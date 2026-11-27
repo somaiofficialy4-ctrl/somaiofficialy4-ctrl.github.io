@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="How to disconnect providers, revoke grants and delete Y4 Video Studio data and backups.">
+  <meta name="referrer" content="no-referrer">
+  <title>Data &amp; disconnection | Y4 Video Studio</title>
+  <link rel="canonical" href="https://somaiofficialy4-ctrl.github.io/data-deletion.html">
+  <link rel="icon" href="assets/y4-logo.webp" type="image/webp">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="masthead wrap">
+    <a class="brand" href="./"><img src="assets/y4-logo.webp" width="38" height="38" alt="">Y4 Video Studio</a>
+    <nav aria-label="Main navigation"><ul><li><a href="./">Home</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="data-deletion.html" aria-current="page">Data &amp; disconnection</a></li></ul></nav>
+  </div></header>
+<main id="main" class="wrap policy"><h1>Data &amp; disconnection</h1>
+<p class="lead">You can remove a desktop connection, revoke a provider grant, and remove saved copies independently.</p>
+<h2>1. Disconnect the desktop integration</h2>
+<ul>
+<li><strong>YouTube, TikTok, Facebook, or Instagram.</strong> Open <strong>Growth &amp; Analytics</strong>, select the platform and connected account, and choose <strong>Disconnect locally</strong>. This removes the saved local grant. Local observations and exports remain on disk.</li>
+<li><strong>Google Drive.</strong> In <strong>Drive &amp; Backups</strong>, select the account and choose <strong>Disconnect active account</strong>. Choose Google's revocation option if you also want the app to request revocation. Review any configured automatic backup schedule. Previously uploaded files remain in Drive.</li>
+<li><strong>Other provider keys.</strong> In the relevant provider settings, remove saved keys and revoke or rotate them in the provider dashboard if needed.</li>
+</ul>
+<h2>2. Revoke access with the provider</h2>
+<p>Open the provider's account settings and remove the authorized application or integration. For YouTube and Drive, use your <a href="https://myaccount.google.com/connections">Google Account connections</a>. For TikTok, Facebook, and Instagram, use the platform's connected-app or business-integration controls. If you supplied a token from a separate approved app, revoke the grant for that app or invalidate its token using the provider's controls.</p>
+<h2>3. Delete local or cloud copies</h2>
+<ol>
+<li>To remove a CSV batch from the local analytics history, select its account in <strong>Growth &amp; Analytics</strong> and use <strong>Roll back import</strong>. Earlier observations for those keys may reappear.</li>
+<li>To remove an entire workspace, first close Y4. Confirm the correct workspace folder and remove it using your file manager. On Linux the default is typically <code>~/.config/Y4 Video Studio</code>. A restored workspace uses its own folder. This can permanently delete projects, media, settings, analytics and local grants.</li>
+<li>Delete any separate reports, exports or archives you created, including copies in other folders and your system Trash. To remove Drive copies, delete them in Google Drive and empty its Trash if permanent deletion is intended.</li>
+<li>Delete social posts and requests for removal of provider-held data through the corresponding platform. Disconnecting Y4 does not remove provider-held data or copies you shared elsewhere.</li>
+</ol>
+<h2>Request help or deletion of correspondence</h2>
+<p>Email <a href="mailto:somaiofficialy4@gmail.com">somaiofficialy4@gmail.com</a> with the subject “Y4 data deletion” and tell us which information you sent to Y4 and want removed. We may ask for enough information to identify the correspondence and verify the request. Never send access tokens, API keys, passwords or workspace archives.</p>
+</main>
+  <footer><div class="footer wrap">
+    <p><strong>Y4 Video Studio</strong><small>Support · <a href="mailto:somaiofficialy4@gmail.com">somaiofficialy4@gmail.com</a></small></p>
+    <nav aria-label="Footer navigation"><ul><li><a href="./">Home</a></li><li><a href="privacy.html">Privacy Policy</a></li><li><a href="terms.html">Terms of Service</a></li><li><a href="data-deletion.html" aria-current="page">Data &amp; disconnection</a></li></ul></nav>
+  </div></footer>
+</body>
+</html>
