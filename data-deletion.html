@@ -20,10 +20,17 @@
 <p class="lead">You can remove a desktop connection, revoke a provider grant, and remove saved copies independently.</p>
 <h2>1. Disconnect the desktop integration</h2>
 <ul>
-<li><strong>YouTube, TikTok, Facebook, or Instagram.</strong> Open <strong>Growth &amp; Analytics</strong>, select the platform and connected account, and choose <strong>Disconnect locally</strong>. This removes the saved local grant. Local observations and exports remain on disk.</li>
+<li><strong>YouTube, Facebook, or Instagram.</strong> Open <strong>Growth &amp; Analytics</strong>, select the platform and connected account, and choose <strong>Disconnect locally</strong>. This removes the saved local grant. Local observations and exports remain on disk.</li>
 <li><strong>Google Drive.</strong> In <strong>Drive &amp; Backups</strong>, select the account and choose <strong>Disconnect active account</strong>. Choose Google's revocation option if you also want the app to request revocation. Review any configured automatic backup schedule. Previously uploaded files remain in Drive.</li>
 <li><strong>Other provider keys.</strong> In the relevant provider settings, remove saved keys and revoke or rotate them in the provider dashboard if needed.</li>
 </ul>
+<h3 id="tiktok">TikTok disconnection and revocation</h3>
+<ol>
+<li>Open <strong>Growth &amp; Analytics</strong>, choose <strong>TikTok</strong>, and select the connected account under <strong>TikTok Login Kit &amp; Display API</strong>.</li>
+<li>With the matching token broker running, choose <strong>Revoke and disconnect</strong> and confirm. Y4 requests revocation from TikTok and removes the locally stored grant after TikTok confirms. If the request fails, retry when the broker and TikTok are available, or remove access through TikTok settings.</li>
+<li>To remove the grant from this device only, choose <strong>Disconnect locally</strong>. To revoke the remaining provider grant, remove Y4 from TikTok’s connected-app settings. For earlier access-token connections, open <strong>Existing TikTok access-token connections</strong>, remove the local connection, and revoke the grant for the app that issued the token through TikTok.</li>
+</ol>
+<p>Disconnection clears the selected account’s live analytics view. Manually entered or imported observations and any copies you saved remain until you remove them using the steps below.</p>
 <h2>2. Revoke access with the provider</h2>
 <p>Open the provider's account settings and remove the authorized application or integration. For YouTube and Drive, use your <a href="https://myaccount.google.com/connections">Google Account connections</a>. For TikTok, Facebook, and Instagram, use the platform's connected-app or business-integration controls. If you supplied a token from a separate approved app, revoke the grant for that app or invalidate its token using the provider's controls.</p>
 <h2>3. Delete local or cloud copies</h2>

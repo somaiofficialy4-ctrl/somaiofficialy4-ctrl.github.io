@@ -24,8 +24,17 @@
 <h2>Desktop workspace data</h2>
 <p>The app stores projects, scripts, research notes, media, approvals, preferences, manual social analytics, CSV imports, and growth notes in a local workspace. Edited or imported analytics can have revision history. Exports and backup archives are saved to locations you choose. The app has no Y4-hosted account database.</p>
 <h2>Social account access and analytics</h2>
-<p>YouTube uses Google Desktop OAuth with read-only channel and analytics scopes. TikTok, Facebook and Instagram currently accept existing provider-issued access tokens through a native prompt. The desktop main process stores grants and keys using OS-backed encrypted storage where supported. These secrets are kept out of webpage and desktop renderer views.</p>
-<p>When you authorize an account check or fetch, the desktop app sends the corresponding credential and required account, metric or date parameters to that provider. TikTok may return identity, follower counts and cumulative metrics for recent public videos. YouTube may return channel and daily owner metrics. Facebook and Instagram may return eligible Page or professional account identity and selected insights.</p>
+<p>YouTube uses Google Desktop OAuth with read-only channel and analytics scopes. Facebook and Instagram accept existing provider-issued access tokens through a native prompt. The desktop main process stores grants and keys using OS-backed encrypted storage where supported. These secrets are kept out of webpage and desktop renderer views.</p>
+<p>When you authorize an account check or fetch, the desktop app sends the corresponding credential and required account, metric or date parameters to that provider. YouTube may return channel and daily owner metrics. Facebook and Instagram may return eligible Page or professional account identity and selected insights.</p>
+<h3>Connecting TikTok</h3>
+<p>TikTok Login Kit opens in your system browser. You sign in and grant access on TikTok, which returns an authorization code to the app through a local callback protected by state validation and PKCE. A separate operator-run token broker exchanges the code and handles token refresh and revocation. The broker uses the TikTok app secret in memory for these calls. The secret is kept outside the desktop app, website, and backup archives. Y4 stores the access and refresh tokens, associated account identifier, granted scopes, and expiration information locally in its OS-backed encrypted credential store. The app can refresh tokens as needed during an authorized fetch.</p>
+<p>Y4 requests these read-only permissions so it can display your account and public-video performance in Growth &amp; Analytics.</p>
+<ul>
+<li><code>user.info.basic</code> provides the account identifier and profile display name.</li>
+<li><code>user.info.stats</code> provides available follower and following counts, likes received, and public video count.</li>
+<li><code>video.list</code> provides recent public video information and available cumulative views, likes, comments, and shares.</li>
+</ul>
+<p>The desktop app sends authorized requests directly to TikTok. The broker sends authentication requests directly to TikTok. Live results remain in the current view. An existing provider-issued access token can also be added through the separate native token prompt. <a href="data-deletion.html#tiktok">Manage or revoke TikTok access</a>.</p>
 <p>Live social observations stay in the current account view. They are excluded from Studio report exports, backups, and Growth Advisor prompts. Manually entered observations and imported data are stored locally and may appear in exports or backups you create. Social connectors do not post, follow, like, or comment.</p>
 <h2>Optional external services</h2>
 <ul>
